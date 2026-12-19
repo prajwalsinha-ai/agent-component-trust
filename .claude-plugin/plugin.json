@@ -1,0 +1,8 @@
+{
+  "name": "agent-component-trust",
+  "description": "Know what your agent loads: MCP servers, skills and plugins, their publishers, pinning, and whether they changed since approval.",
+  "version": "0.1.0",
+  "author": {"name": "Prajwal Sinha"},
+  "license": "MIT",
+  "keywords": ["ai-agents", "mcp", "supply-chain", "security", "trust"]
+}
