@@ -1,0 +1,12 @@
+{
+  "name": "agent-component-trust",
+  "owner": {"name": "Prajwal Sinha"},
+  "plugins": [
+    {
+      "name": "agent-component-trust",
+      "source": "./",
+      "description": "Scan agent components for publisher, pinning and unapproved changes.",
+      "version": "0.1.0"
+    }
+  ]
+}
